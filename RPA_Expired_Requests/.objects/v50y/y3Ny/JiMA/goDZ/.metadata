@@ -1,0 +1,14 @@
+﻿{
+  "Name": "thumb_downAbandon",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "goDZRz57rESxK9aNNZl_HA",
+  "Reference": "wtLsiShBF0Ojtw0Ohbeegw/goDZRz57rESxK9aNNZl_HA",
+  "ParentRef": "wtLsiShBF0Ojtw0Ohbeegw/JiMA94gx4Ue48SrIEhZDeg",
+  "Created": "2026-02-03T13:32:35.3587345Z",
+  "Updated": "2026-02-03T13:32:35.3587345Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

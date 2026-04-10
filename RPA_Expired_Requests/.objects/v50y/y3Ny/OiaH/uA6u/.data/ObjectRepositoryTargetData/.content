@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="wwy8TMgEqECSRS2d4EWYgg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.whoz.com/workspace/65a68c12390d1d399d5139a7/demands/assignments/requests;workspaceId=65a68c12390d1d399d5139a7;xf_talent_ScopeFilter_value=EMPLOYEE_STAFFED,EMPLOYEE_UNSTAFFED,EXTERNAL_STAFFED;vm_viewMode=LIST;tr_fullText=KYT2V7;tr_preset=FOR_TALENT_ID;tr_forTalentId=68fb8ea116668807a48b8e48;tr_sortField_0=startDate;tr_sortDirection_0=ASC" CVScreenId="d7204668-5c46-4f10-a898-43f894295553" CvElementArea="115, 361, 26, 27" CvType="Icon" DesignTimeRectangle="119, 364, 22, 22" ElementType="Icon" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl parentid='mat-menu-panel-1' tag='MAT-ICON' type='' class='mat-icon notranslate material-symbols-outlined mat-icon-no-color ng-star-inserted' aaname='home' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='home' /&gt;" Guid="a1752aae-18d2-41aa-b31d-6d59eba1707b" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAADoSURBVEhL7ZC9DkRAFIW9LIloUYhSqdB4AjWNV9CpqCg9gIJCJH7OxiYmzNg1K2ubnS85zcyd+2WOhB8h0Qd38eeieZ4xTRN9zAW3aBgGRFEEy7JQliV9fQqXqK5ruK4LWZaf0TQNcRx/9LtTUZ7n0HWdSNYoigLP89C2Lf3kkJeitSpVVRnJNqZpclV5KKKrOgtPlYyoaRrYts0sO8tSZRAE9DoCI1p+YxgGs4gnvu/T6whC9DZfEYVhSGa6roPjOMyMEAnRNVHf90jTFEmS7FJVFZkZxxFZljEzRVHsdm1hRHchRJd5ACmlQsHAVEd1AAAAAElFTkSuQmCC" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Talent requests • Whoz' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d7204668-5c46-4f10-a898-43f894295553" CvTextArea="149, 368, 54, 16" CvTextArgument="Home" CvType="Text" DesignTimeRectangle="151, 363, 51, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Home' parentid='mat-menu-panel-1' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Home' /&gt;" Guid="4dae5610-96c3-40e5-9a21-6753e5de8ab4" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4c8f25c9d08d267c76657304a273dc4c.png" xmlns="">0J0GrmW9oKkyapIHhiQ61DA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

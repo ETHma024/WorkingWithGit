@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="WifUBlxBnkqsrGDkD-VNeQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.whoz.com/workspace/65a68c12390d1d399d5139a7/home" CVScreenId="7e931ebc-e004-4e12-a02a-5013ba21a32e" CvTextArea="531, 437, 149, 23" CvTextArgument="Talent requests" CvType="Text" DesignTimeRectangle="534, 432, 146, 28" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='Talent requests' parentid='mat-menu-panel-2' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Talent requests' /&gt;" Guid="7d29d23e-3e5c-40c2-8d3c-cc2c8b5df25c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Whoz' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="7e931ebc-e004-4e12-a02a-5013ba21a32e" CvTextArea="497, 438, 183, 22" CvTextArgument="EQ Talent requests" CvType="Text" DesignTimeRectangle="474, 417, 450, 60" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='manage_searchTalent requests' aria-role='menuitem' tag='BUTTON' type='' class='mat-mdc-menu-item mat-focus-indicator menu-item-with-icon' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='manage_search&amp;#xA;Talent requests' /&gt;" Guid="c64bb0fc-9fdc-4fc3-a50e-9a7e24f77ab0" SearchSteps="FuzzySelector, CV" />
+          <Target CVScreenId="7e931ebc-e004-4e12-a02a-5013ba21a32e" CvTextArea="533, 375, 154, 25" CvTextArgument="Staffing pipeline" CvType="Text" DesignTimeRectangle="534, 372, 153, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Staffing pipeline' parentid='mat-menu-panel-2' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Staffing pipeline' /&gt;" Guid="0b37f65a-1677-488d-abe6-83f317d5a73d" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="064bb593f944505e723abde32c2c2dd3.png" xmlns="">037ExfmuwtEeO_1aYHGm-mg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

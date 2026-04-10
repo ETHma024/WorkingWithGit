@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Abandon the talent requ…",
+  "Type": "Element",
+  "Id": "bF3jg1_BBUGnl3YVHnGeoA",
+  "Reference": "wtLsiShBF0Ojtw0Ohbeegw/bF3jg1_BBUGnl3YVHnGeoA",
+  "ParentRef": "wtLsiShBF0Ojtw0Ohbeegw/JiMA94gx4Ue48SrIEhZDeg",
+  "Created": "2026-02-03T13:34:24.8953268Z",
+  "Updated": "2026-02-03T13:34:24.8953268Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

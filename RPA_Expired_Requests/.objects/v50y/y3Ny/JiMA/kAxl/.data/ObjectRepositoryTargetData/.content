@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="70eesFTl_EiRmgeZVi07KQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.whoz.com/workspace/65a68c12390d1d399d5139a7/home" CVScreenId="298bb11d-a805-4398-9386-a8a62c6e676a" CvTextArea="480, 299, 96, 19" CvTextArgument="Demands" CvType="Text" DesignTimeRectangle="483, 294, 92, 28" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname=' Demands ' class='menu-title-text' parentid='main-navigation' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' check:innerText='Demands' /&gt;" Guid="43116fd9-7e6f-41ed-91be-85230e2defe7" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Whoz' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="298bb11d-a805-4398-9386-a8a62c6e676a" CvElementArea="579, 294, 27, 27" CvTextArea="480, 299, 96, 19" CvTextArgument="Demands" CvType="ArrowButton" DesignTimeRectangle="474, 270, 140, 75" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Open Demands menu' tag='BUTTON' type='' class='mat-mdc-menu-trigger menu-element-wrapper module' aaname=' Demands keyboard_arrow_down' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Demands&amp;#xA;keyboard_arrow_down' /&gt;" Guid="ad0bc891-83aa-4bf6-bc77-92eeea5a7fa9" SearchSteps="FuzzySelector, CV" />
+          <Target CVScreenId="298bb11d-a805-4398-9386-a8a62c6e676a" CvTextArea="324, 299, 76, 19" CvTextArgument="Talents" CvType="Text" DesignTimeRectangle="328, 294, 71, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='menu-title-text' parentid='main-navigation' tag='SPAN' type='' aaname=' Talents ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Talents' /&gt;" Guid="237d4acc-c91d-445e-a379-2b6d41bb454e" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="7e82f6781daf74f24d44a233a963fcf0.png" xmlns="">0ZQEp1jBiSUabYsCsPfH7NQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

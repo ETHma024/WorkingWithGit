@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Format Cells",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "kECgTNb7iU6WTsa4e1mfyQ",
+  "Reference": "wtLsiShBF0Ojtw0Ohbeegw/kECgTNb7iU6WTsa4e1mfyQ",
+  "ParentRef": "wtLsiShBF0Ojtw0Ohbeegw/fmlbbnw_Y0qFtwFlvhu1tw",
+  "Created": "2026-02-18T09:28:19.2031044Z",
+  "Updated": "2026-02-18T09:28:19.2031044Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

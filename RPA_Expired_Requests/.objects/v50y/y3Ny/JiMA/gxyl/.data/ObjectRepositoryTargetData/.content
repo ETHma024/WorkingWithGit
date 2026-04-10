@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="nt4UBBifkkuySswQiJMAZg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.whoz.com/workspace/65a68c12390d1d399d5139a7/demands/assignments/requests;workspaceId=65a68c12390d1d399d5139a7;xf_talent_ScopeFilter_value=EMPLOYEE_STAFFED,EMPLOYEE_UNSTAFFED,EXTERNAL_STAFFED;vm_viewMode=LIST;tr_preset=FOR_TALENT_ID;tr_forTalentId=68fb8ea116668807a48b8e48;tr_sortField=startDate;tr_sortDirection=ASC" CVScreenId="1ecda4b6-2f2c-43ca-b9eb-f1b7dbafaa0f" CvTextArea="645, 648, 249, 24" CvTextArgument="[string.Format(&quot;{0}&quot;, strAbandonedReason)]" CvType="Text" DesignTimeRectangle="645, 648, 249, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="[string.Format(&quot;&lt;webctrl class='text' parentid='mat-option-*' tag='SPAN' visibleinnertext='{0}' /&gt;&quot;, strAbandonedReason)]" Guid="735cc648-a9e4-4364-8a5d-aff8c85cfcab" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Talent requests • Whoz' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1ecda4b6-2f2c-43ca-b9eb-f1b7dbafaa0f" CvTextArea="608, 440, 510, 24" CvTextArgument="Are you sure you want to abandon this talent request?" CvType="Text" DesignTimeRectangle="608, 439, 510, 24" ElementType="Text" Guid="1e77c16b-bd52-43f7-92b3-f24746787374" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d3b9301343454df8a2df2b3ad67ec169.png" xmlns="">0sqtaigjUmE-mAiSFVsmNDQ</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="" Name="strAbandonedReason" />
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

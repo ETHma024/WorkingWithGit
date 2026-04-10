@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Sogeti NL",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "NH3urY5sGkO8j0DC7uhb1Q",
+  "Reference": "wtLsiShBF0Ojtw0Ohbeegw/NH3urY5sGkO8j0DC7uhb1Q",
+  "ParentRef": "wtLsiShBF0Ojtw0Ohbeegw/OiaHFiwxlUGoi6VZlL9HXQ",
+  "Created": "2026-02-16T10:03:19.7637045Z",
+  "Updated": "2026-02-16T10:03:19.7637045Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

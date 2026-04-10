@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="RaBXJLol8EixiBcGfVcNIQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.whoz.com/auth/realms/whoz/protocol/openid-connect/auth" DesignTimeRectangle="11, 117, 1897, 947" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BODY' /&gt;" Guid="0ae61f63-f5df-4810-a3c9-d3d4939b7c29" ScopeSelectorArgument="&lt;html app='chrome.exe' title='whoz' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3fed882ab562c49cc8640bf73a2bb5a0.png" xmlns="">0eEk-1KiKG0Ku9ozrZywKCw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetAttributeGeneric</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

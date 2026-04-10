@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome whoz",
+  "Type": "Screen",
+  "Id": "FcCDVCASCkqH6AQOO5hHGw",
+  "Reference": "wtLsiShBF0Ojtw0Ohbeegw/FcCDVCASCkqH6AQOO5hHGw",
+  "ParentRef": "wtLsiShBF0Ojtw0Ohbeegw/y3Ny7-BIXEmnqeGbjfTurA",
+  "Created": "2026-01-26T14:40:40.7197173Z",
+  "Updated": "2026-01-26T14:40:40.7197173Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Talent requests(1)",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "6t1iOIKRFE2UPqX5AhC4uw",
+  "Reference": "wtLsiShBF0Ojtw0Ohbeegw/6t1iOIKRFE2UPqX5AhC4uw",
+  "ParentRef": "wtLsiShBF0Ojtw0Ohbeegw/JiMA94gx4Ue48SrIEhZDeg",
+  "Created": "2026-02-03T13:19:27.3523008Z",
+  "Updated": "2026-02-03T13:19:27.3523008Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

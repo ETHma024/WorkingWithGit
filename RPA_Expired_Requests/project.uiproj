@@ -1,0 +1,6 @@
+{
+  "Name": "Whoz Talent Request Archiver",
+  "ProjectType": "Process",
+  "Description": "Archives expired requests in Whoz application",
+  "MainFile": "Main.xaml"
+}

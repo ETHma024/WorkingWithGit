@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="H4Wan6QtbUuK20CG7S1ToQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="82b48866-d2ba-46c0-85a8-8f1e401a0c41" DesignTimeRectangle="1818, 392, 96, 29" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia automationid='Grid' cls='XLSpreadsheetGrid' name='Grid' /&gt;&lt;uia cls='XLGridColumnHeader' name='M' tableRow='0' /&gt;" Guid="5d21200f-b43e-4958-bea4-b6ac61a2e866" ScopeSelectorArgument="&lt;wnd app='excel.exe' cls='XLMAIN' title='requests_original_20-01-2026_17-31 - Excel' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7339042b81fca1458a0ec1fc2423a80b.png" xmlns="">04J_itT04B0aHs9a45TTM2w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

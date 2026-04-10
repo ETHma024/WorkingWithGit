@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Short Date",
+  "Type": "Element",
+  "Id": "JDy9jF7IP0K29zCaNDRBSA",
+  "Reference": "wtLsiShBF0Ojtw0Ohbeegw/JDy9jF7IP0K29zCaNDRBSA",
+  "ParentRef": "wtLsiShBF0Ojtw0Ohbeegw/dgtbEhpx80K4-v0HXzH_Cg",
+  "Created": "2026-03-31T08:21:55.2068319Z",
+  "Updated": "2026-03-31T08:21:55.2068319Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.27.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

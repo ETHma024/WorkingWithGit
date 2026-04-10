@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Format Cells...",
+  "Type": "Element",
+  "Id": "zeLflS5AQ06l344OxcdscQ",
+  "Reference": "wtLsiShBF0Ojtw0Ohbeegw/zeLflS5AQ06l344OxcdscQ",
+  "ParentRef": "wtLsiShBF0Ojtw0Ohbeegw/dgtbEhpx80K4-v0HXzH_Cg",
+  "Created": "2026-02-18T09:22:27.6817771Z",
+  "Updated": "2026-02-18T09:22:27.6817771Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

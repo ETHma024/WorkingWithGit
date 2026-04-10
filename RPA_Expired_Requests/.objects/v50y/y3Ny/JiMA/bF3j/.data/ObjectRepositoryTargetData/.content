@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="GPFrK3bGy0e_JSh0P_H2Bg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.whoz.com/workspace/65a68c12390d1d399d5139a7/demands/assignments/requests;workspaceId=65a68c12390d1d399d5139a7;xf_talent_ScopeFilter_value=EMPLOYEE_STAFFED,EMPLOYEE_UNSTAFFED,EXTERNAL_STAFFED;vm_viewMode=LIST;tr_fullText=EMTE8S;tr_preset=FOR_TALENT_ID;tr_forTalentId=68fb8ea116668807a48b8e48;tr_sortField=startDate;tr_sortDirection=ASC" CVScreenId="458973d4-3949-424a-a1ab-9fec36e3bfe6" CvTextArea="645, 845, 238, 23" CvTextArgument="Selection of a competitor" CvType="Text" DesignTimeRectangle="611, 820, 745, 72" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='mat-option-10' tag='MAT-OPTION' /&gt;" Guid="402ed78c-db1a-427a-b406-73948f2559fd" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Talent requests • Whoz' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="458973d4-3949-424a-a1ab-9fec36e3bfe6" CvTextArea="608, 378, 422, 35" CvTextArgument="Abandon the talent request" CvType="Text" DesignTimeRectangle="608, 378, 422, 35" ElementType="Text" Guid="9851fa2d-2ff3-4dbc-8fe5-231407552300" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="089a7d03aabbe6062a60eda24e47cadc.png" xmlns="">0lAHR8YDyJk-JA18sda1tUQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

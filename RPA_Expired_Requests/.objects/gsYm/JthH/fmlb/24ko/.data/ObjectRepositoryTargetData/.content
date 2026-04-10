@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VPWYp8zbZ0y-yALAiVeFnQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="bd13646f-02eb-4d3a-86b4-38cd37f96b58" CvElementArea="510, 719, 127, 39" CvTextArea="561, 730, 24, 15" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="512, 720, 126, 38" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia name='OK' role='button' /&gt;" Guid="4ad4927c-2be5-4024-ba37-e13caa2cd279" ScopeSelectorArgument="&lt;wnd app='excel.exe' cls='bosa_sdm_XL9' title='Format Cells' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="bd13646f-02eb-4d3a-86b4-38cd37f96b58" CvElementArea="650, 719, 127, 39" CvTextArea="688, 730, 48, 16" CvTextArgument="Cancel" CvType="Button" DesignTimeRectangle="652, 720, 126, 38" ElementType="Button" FuzzySelectorArgument="&lt;uia name='Cancel' role='button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:fulltext='Cancel' /&gt;" Guid="2dfd193e-79e9-4357-9d35-4ddcc04e4843" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="7caa1111645de206d14ec04bded9374c.png" xmlns="">0tichHdroIkymMbtre8977g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

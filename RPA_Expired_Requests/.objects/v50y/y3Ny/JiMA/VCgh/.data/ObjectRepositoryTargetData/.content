@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="5Fmo-hFNBEm6K2YEFUXUsg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.whoz.com/workspace/65a68c12390d1d399d5139a7/demands/assignments/requests;workspaceId=65a68c12390d1d399d5139a7;xf_talent_ScopeFilter_value=EMPLOYEE_STAFFED,EMPLOYEE_UNSTAFFED,EXTERNAL_STAFFED;vm_viewMode=LIST;tr_fullText=29TGTR;tr_preset=FOR_TALENT_ID;tr_forTalentId=68fb8ea116668807a48b8e48;tr_sortField_0=startDate;tr_sortDirection_0=ASC" CVScreenId="9177de09-ba41-4349-bb6e-6560d2287b7f" CvTextArea="1203, 624, 81, 18" CvTextArgument="Abandon" CvType="Text" DesignTimeRectangle="1205, 620, 79, 27" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='Abandon ' class='mdc-button__label' parentid='mat-mdc-dialog-3' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' check:innerText='Abandon' /&gt;" Guid="6535f3fb-6f66-46c4-b4e5-c1e7c2e504af" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Talent requests • Whoz' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="9177de09-ba41-4349-bb6e-6560d2287b7f" CvTextArea="644, 375, 381, 33" CvTextArgument="Abandon the talent request" CvType="Text" DesignTimeRectangle="647, 371, 377, 36" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='H2' type='' class='title ng-star-inserted' aaname='Abandon the talent request' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Abandon the talent request' /&gt;" Guid="6d57f409-1b5a-45a3-ad87-119f9fa85924" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ed39e3d956f316091554702defa08fc6.png" xmlns="">0YPxoSTzVhk-m5rY-Bji6Tw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

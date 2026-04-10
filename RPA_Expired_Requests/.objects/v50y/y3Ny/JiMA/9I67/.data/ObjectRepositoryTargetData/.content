@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="UYHZsQ_EOUqmYyW3SaDoZA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.whoz.com/workspace/65a68c12390d1d399d5139a7/demands/assignments/requests;workspaceId=65a68c12390d1d399d5139a7;xf_talent_ScopeFilter_value=EMPLOYEE_STAFFED,EMPLOYEE_UNSTAFFED,EXTERNAL_STAFFED;vm_viewMode=LIST;tr_fullText=EMTE8S;tr_preset=FOR_TALENT_ID;tr_forTalentId=68fb8ea116668807a48b8e48;tr_sortField=startDate;tr_sortDirection=ASC" DesignTimeRectangle="635, 572, 697, 30" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='mat-option-0' tag='SPAN' /&gt;" Guid="deebfd1e-505d-473b-8e58-5e374730ef2c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Talent requests • Whoz' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1fbdaaf216aa8687f67e4cff7ff55f6d.png" xmlns="">0_B6HRleZV0W1bGxMK1EX0w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

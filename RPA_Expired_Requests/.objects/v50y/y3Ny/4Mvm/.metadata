@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Talent requests • Whoz",
+  "Type": "Screen",
+  "Id": "4MvmlsTpP0WS6A4RGJbQZw",
+  "Reference": "wtLsiShBF0Ojtw0Ohbeegw/4MvmlsTpP0WS6A4RGJbQZw",
+  "ParentRef": "wtLsiShBF0Ojtw0Ohbeegw/y3Ny7-BIXEmnqeGbjfTurA",
+  "Created": "2026-02-06T17:01:34.9319932Z",
+  "Updated": "2026-02-06T17:01:34.9319932Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

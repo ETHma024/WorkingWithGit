@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="MkWcX26ywUex3O6rmV06ww" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.whoz.com/workspace/65a68c12390d1d399d5139a7/demands/assignments/requests;workspaceId=65a68c12390d1d399d5139a7;xf_talent_ScopeFilter_value=EMPLOYEE_STAFFED,EMPLOYEE_UNSTAFFED,EXTERNAL_STAFFED;vm_viewMode=LIST;tr_fullText=EMTE8S;tr_preset=FOR_TALENT_ID;tr_forTalentId=68fb8ea116668807a48b8e48;tr_sortField=startDate;tr_sortDirection=ASC" CVScreenId="b3cd6c97-bb31-4951-92e4-1c860816c447" CvElementArea="609, 474, 723, 77" CvType="InputBox" DesignTimeRectangle="611, 476, 720, 75" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;mat-dialog-container&amp;gt;div&amp;gt;div&amp;gt;bn-confirm-dialog&amp;gt;bn-container&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;bn-container-content&amp;gt;bn-custom-field-input&amp;gt;mat-form-field&amp;gt;div' parentid='mat-mdc-dialog-10' tag='DIV' /&gt;" Guid="5d1739f3-509a-434f-8f39-19873aaa23c5" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Talent requests • Whoz' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b3cd6c97-bb31-4951-92e4-1c860816c447" CvTextArea="608, 440, 510, 24" CvTextArgument="Are you sure you want to abandon this talent request?" CvType="Text" DesignTimeRectangle="611, 435, 720, 29" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='mat-mdc-dialog-10' tag='P' type='' class='' aaname='Are you sure you want to abandon this talent request?' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Are you sure you want to abandon this talent request?' /&gt;" Guid="e600ac62-e9cc-4525-b98f-0eaa8681839b" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d34d27a3d791f4b74c6a4052ceed31dd.png" xmlns="">0h1ewcp4o50C_cfyy6JS1Fw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SelectItem</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

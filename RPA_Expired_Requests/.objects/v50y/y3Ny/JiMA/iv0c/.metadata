@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Cancel",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "iv0c-gUd6EyJvJjxvnyJMA",
+  "Reference": "wtLsiShBF0Ojtw0Ohbeegw/iv0c-gUd6EyJvJjxvnyJMA",
+  "ParentRef": "wtLsiShBF0Ojtw0Ohbeegw/JiMA94gx4Ue48SrIEhZDeg",
+  "Created": "2026-02-10T10:04:59.2090844Z",
+  "Updated": "2026-02-10T10:04:59.2090844Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

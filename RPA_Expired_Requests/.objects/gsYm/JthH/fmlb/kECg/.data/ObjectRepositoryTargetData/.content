@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="h3JP_PEFS06Ls8GarfSH4A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="66e784f0-1788-4c79-9e05-f2130f19653b" CvElementArea="34, 105, 22, 22" CvTextArea="60, 109, 51, 16" CvTextArgument="Locked" CvType="CheckBox" DesignTimeRectangle="35, 105, 76, 22" ElementType="CheckBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia name='Locked' role='check box' /&gt;" Guid="3dc25862-f968-4e06-a5f8-f1f3ff9d529d" ScopeSelectorArgument="&lt;wnd app='excel.exe' cls='bosa_sdm_XL9' title='Format Cells' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="66e784f0-1788-4c79-9e05-f2130f19653b" CvTextArea="21, 12, 99, 18" CvTextArgument="Format Cells" CvType="Text" DesignTimeRectangle="21, 12, 99, 18" ElementType="Text" Guid="aff34eed-45d5-4f47-8fd9-5cd2925b171c" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="85a533affab7cea24ca3cc4615b0025d.png" xmlns="">0g6nhBd4hP0eAfe4xtGW74Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

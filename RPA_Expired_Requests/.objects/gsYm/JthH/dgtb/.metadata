@@ -1,0 +1,13 @@
+﻿{
+  "Name": "requests",
+  "Type": "Screen",
+  "Id": "dgtbEhpx80K4-v0HXzH_Cg",
+  "Reference": "wtLsiShBF0Ojtw0Ohbeegw/dgtbEhpx80K4-v0HXzH_Cg",
+  "ParentRef": "wtLsiShBF0Ojtw0Ohbeegw/JthH2oixwUKAh4Ve2ndvkw",
+  "Created": "2026-02-18T09:17:00.2794825Z",
+  "Updated": "2026-02-18T09:17:00.2794825Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

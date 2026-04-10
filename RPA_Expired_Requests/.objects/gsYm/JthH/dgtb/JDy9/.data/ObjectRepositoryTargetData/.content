@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="NvuN5fBFhUqRPbGHUQHsGw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="766, 460, 299, 72" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia cls='MsoCommandBar' helpText='Ribbon toolbar' /&gt;&lt;uia cls='NetUIOrderedGroup' name='Home' /&gt;&lt;uia cls='NetUIChunk' name='Number' /&gt;&lt;uia automationid='NumberFormatGallery' cls='NetUIComboboxAnchor' name='Number Format' /&gt;&lt;uia cls='NetUIGalleryCategoryContainer' name=' ' /&gt;&lt;uia cls='NetUIGalleryButton' name='Short Date' /&gt;" Guid="557648b7-55f3-4b9d-a4a6-eecaa58ebf65" ScopeSelectorArgument="&lt;wnd app='excel.exe' cls='XLMAIN' title='requests_Template 2 - Excel' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="621d07315c0edcbbcbb0ff51c6ff9622.jpg" xmlns="">0JPZzB6pl1EeoCWQOC3wmcQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

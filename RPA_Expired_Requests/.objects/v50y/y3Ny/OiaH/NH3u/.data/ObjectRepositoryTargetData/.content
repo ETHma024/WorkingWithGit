@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="sAzVTxxkI0eye8V6KqmnrQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.whoz.com/workspace/65a68c12390d1d399d5139a7/demands/assignments/requests;workspaceId=65a68c12390d1d399d5139a7;xf_talent_ScopeFilter_value=EMPLOYEE_STAFFED,EMPLOYEE_UNSTAFFED,EXTERNAL_STAFFED;vm_viewMode=LIST;tr_fullText=KYT2V7;tr_preset=FOR_TALENT_ID;tr_forTalentId=68fb8ea116668807a48b8e48;tr_sortField_0=startDate;tr_sortDirection_0=ASC" CVScreenId="53f659d9-98d7-46e0-889b-83ca7a187f57" CvElementArea="191, 289, 27, 28" CvType="ArrowButton" DesignTimeRectangle="194, 293, 21, 22" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='MAT-ICON' /&gt;" Guid="214c0aa4-2bf0-4d99-bbdc-a57c7f2b27ec" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Talent requests • Whoz' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="53f659d9-98d7-46e0-889b-83ca7a187f57" CvTextArea="104, 296, 86, 21" CvTextArgument="Sogeti NL" CvType="Text" DesignTimeRectangle="105, 292, 84, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='menu-title-text' tag='SPAN' type='' aaname=' Sogeti NL ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Sogeti NL' /&gt;" Guid="05604d66-28cf-4e78-845b-56230c07d6ae" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e370e702524c4e8f5ccab182843fac0d.png" xmlns="">0WcuauE0ohUykH1EJzQDoFw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

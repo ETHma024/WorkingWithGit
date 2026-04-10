@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="m7b5RbN5-0iKUrMD8-HOWw" Reference="wtLsiShBF0Ojtw0Ohbeegw/zeLflS5AQ06l344OxcdscQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="1544, 819, 330, 44" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia cls='NetUITWMenuItemGroup' idx='3' name=' ' /&gt;&lt;uia cls='NetUITWBtnMenuItem' name='Format Cells...' /&gt;" Guid="ba10ca1d-c18f-462b-871a-9559d8284bd0" ScopeSelectorArgument="&lt;wnd app='excel.exe' cls='XLMAIN' title='requests_original_20-01-2026_17-31 - Excel' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f67b8a889cc2262cc3d5e1b7215ccb74.png" xmlns="">0hpD85Gl7uUWeKPNQf313Mw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

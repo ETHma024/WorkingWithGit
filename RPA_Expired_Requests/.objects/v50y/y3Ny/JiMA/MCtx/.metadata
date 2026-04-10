@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Are you sure you want t…(2)",
+  "Type": "Element",
+  "Id": "MCtxMnuP6UqyEyR9gEgDfg",
+  "Reference": "wtLsiShBF0Ojtw0Ohbeegw/MCtxMnuP6UqyEyR9gEgDfg",
+  "ParentRef": "wtLsiShBF0Ojtw0Ohbeegw/JiMA94gx4Ue48SrIEhZDeg",
+  "Created": "2026-02-11T14:22:09.6672866Z",
+  "Updated": "2026-02-11T14:22:09.6672866Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

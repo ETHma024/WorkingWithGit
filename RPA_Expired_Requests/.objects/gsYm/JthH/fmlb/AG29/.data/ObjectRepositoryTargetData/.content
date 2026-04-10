@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="vovQFCmEb06Tm7n8rLMrtg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="20bf544c-6098-473d-8e03-aee607599bd9" CvElementArea="481, 55, 103, 36" CvTextArea="496, 66, 72, 15" CvTextArgument="Protection" CvType="Button" DesignTimeRectangle="483, 58, 101, 31" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia name='Format Cells' role='tab' /&gt;&lt;uia name='Protection' role='tab item' /&gt;" Guid="3cffad0c-f758-4da2-b020-af04b25eeeb4" ScopeSelectorArgument="&lt;wnd app='excel.exe' cls='bosa_sdm_XL9' title='Format Cells' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="20bf544c-6098-473d-8e03-aee607599bd9" CvElementArea="391, 57, 91, 33" CvTextArea="426, 66, 21, 16" CvTextArgument="Fill" CvType="Button" DesignTimeRectangle="393, 58, 90, 31" ElementType="Button" FuzzySelectorArgument="&lt;uia name='Format Cells' role='tab' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;uia name='Fill' role='tab item' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:fulltext='Fill' /&gt;" Guid="2e6f92e3-5e68-4ce1-bf5b-e5142a45cceb" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="21f000b620f78f788a1debd355246aef.png" xmlns="">05Y6rIfhZu0GEsZYI07gF1g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

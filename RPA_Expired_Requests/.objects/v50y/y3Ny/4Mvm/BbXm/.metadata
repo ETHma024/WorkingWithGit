@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Selection Select all ro…",
+  "Type": "Element",
+  "Id": "BbXm1ahdqUKENM9waHPF9w",
+  "Reference": "wtLsiShBF0Ojtw0Ohbeegw/BbXm1ahdqUKENM9waHPF9w",
+  "ParentRef": "wtLsiShBF0Ojtw0Ohbeegw/4MvmlsTpP0WS6A4RGJbQZw",
+  "Created": "2026-02-06T17:02:14.9574555Z",
+  "Updated": "2026-02-06T17:02:14.9574555Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

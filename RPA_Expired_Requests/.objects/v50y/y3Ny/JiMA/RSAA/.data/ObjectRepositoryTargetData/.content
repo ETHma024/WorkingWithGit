@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="3R0ECukeHU6qcCguhWOgoA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.whoz.com/workspace/65a68c12390d1d399d5139a7/demands/assignments/requests;workspaceId=65a68c12390d1d399d5139a7;xf_talent_ScopeFilter_value=EMPLOYEE_STAFFED,EMPLOYEE_UNSTAFFED,EXTERNAL_STAFFED;vm_viewMode=LIST;tr_fullText=EMTE8S;tr_preset=FOR_TALENT_ID;tr_forTalentId=68fb8ea116668807a48b8e48;tr_sortField=startDate;tr_sortDirection=ASC" CVScreenId="e3f40dad-9454-438f-bca0-cadad51344ba" CvElementArea="608, 473, 723, 79" CvType="InputBox" DesignTimeRectangle="629, 476, 678, 75" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='mat-mdc-form-field-infix' parentid='mat-mdc-dialog-1' tag='DIV' /&gt;" Guid="9a895280-091c-4b0a-a18f-abdf153caa75" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Talent requests • Whoz' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e3f40dad-9454-438f-bca0-cadad51344ba" CvTextArea="608, 378, 422, 35" CvTextArgument="Abandon the talent request" CvType="Text" DesignTimeRectangle="611, 372, 419, 41" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='H2' type='' class='title ng-star-inserted' aaname='Abandon the talent request' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Abandon the talent request' /&gt;" Guid="b235aba6-6be9-499b-8436-358a3eb71855" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d0e52c1ea2431b0a8eb272040b11fa58.png" xmlns="">0PtmRiv2_gUCWpug-aYg3bw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

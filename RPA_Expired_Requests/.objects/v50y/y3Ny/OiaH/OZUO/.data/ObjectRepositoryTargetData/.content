@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="omKhrYgY90a8xhyA-wkluQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.whoz.com/workspace/65a68c12390d1d399d5139a7/home" CVScreenId="76f3e57f-84e7-4e06-920e-67e74c7bc6a4" CvElementArea="190, 359, 27, 28" CvType="ArrowButton" DesignTimeRectangle="194, 363, 21, 22" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='MAT-ICON' /&gt;" Guid="5ed90c69-4621-429c-83bb-4cfe419dd513" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Whoz' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="76f3e57f-84e7-4e06-920e-67e74c7bc6a4" CvTextArea="102, 365, 88, 22" CvTextArgument="Sogeti NL" CvType="Text" DesignTimeRectangle="105, 362, 84, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='menu-title-text' tag='SPAN' type='' aaname=' Sogeti NL ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Sogeti NL' /&gt;" Guid="77cf7150-3900-4947-b6a0-d6de1caac49f" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9f96c5c11f51207c538e015ddcf8b8a2.png" xmlns="">0oxzCFQM4e0KcXkkEZsduJA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

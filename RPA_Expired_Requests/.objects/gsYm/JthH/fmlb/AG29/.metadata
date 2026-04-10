@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Protection",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "AG29X9PC7kWLXr9OB1rsZw",
+  "Reference": "wtLsiShBF0Ojtw0Ohbeegw/AG29X9PC7kWLXr9OB1rsZw",
+  "ParentRef": "wtLsiShBF0Ojtw0Ohbeegw/fmlbbnw_Y0qFtwFlvhu1tw",
+  "Created": "2026-02-18T09:26:18.7400367Z",
+  "Updated": "2026-02-18T09:26:18.7400367Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

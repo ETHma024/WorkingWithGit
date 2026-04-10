@@ -1,0 +1,14 @@
+﻿{
+  "Name": "more_vert",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "ujU60JiPR0--albLv-qG1g",
+  "Reference": "wtLsiShBF0Ojtw0Ohbeegw/ujU60JiPR0--albLv-qG1g",
+  "ParentRef": "wtLsiShBF0Ojtw0Ohbeegw/JiMA94gx4Ue48SrIEhZDeg",
+  "Created": "2026-02-03T13:31:56.3042867Z",
+  "Updated": "2026-02-03T13:31:56.3042867Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

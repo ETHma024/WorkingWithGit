@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="NgHwAtEV3EmkLTFaOTQQAw" Reference="wtLsiShBF0Ojtw0Ohbeegw/4MvmlsTpP0WS6A4RGJbQZw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-11, -11, 1942, 1150" BrowserType="Chrome" ContentHash="hwzVDjf0M0S1BrJuYJ-ePg" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAIaSURBVFhH7Zc9SwNBEIa3yCWggViIjWCE3CnY+VXESlEQQcVCQVBQsFA7QYgggiL6B4LWUbG1EEuLqFW6/AQV7P34AyfvwqzjbO5yFndauPAkYd+73XdmZwOjJremFcipfFs23bOfdbxqNu358eDWWxxvlfYE+iOjertbHffRfiEesFdG5buNgSQ3J7Ansq6QEikmRatTOFDZlFuXQmI4XlVZkwnzb+BvGujzRv2piWUNfkud6OwYMM8Vh2csPUwjGhpYXyv5NE7KFUsnLs+vzHN45/saO0Y7DVmjoQHw9vqhX357fdeRSh08P73oZ/AttYf7mjEQlsVAA8eHZbNAafvI0nmEMvri8KzRLi+urHc5gQY6OwZNFhCN1MMi5EcjNUmgAcCzMDWxZOaxKB88Q1xrFj0INRCUBR6h1PjRcNNBhBoAJ+UzsyCKkUdI5jBoMyrMhzv72BrR1ADfEEfCIywOzRoTN9e3+s7TkIUZRFMDgAoOV5IipPPldULPNbqWQUQygPTKQSnndUIjavQgkgHAr508X14nMvqu9lF/d6WmwW+5bmQDPAsyQl4nUlsYK/uVPV+zMWdfy8gGALIgI5Sa/OMZHygZA9Mj9j/qjwyg6oGcB9h4cX7Tmgf9hSWNnAc/MhAH/wZUvK1YE1JuXaE5sISEQFOkm9Lfas2+mtPMLzSnGdacErpPTBXia9Uct4ojz+XybbTnJyj3C3mVeWj9AAAAAElFTkSuQmCC" Reference="wtLsiShBF0Ojtw0Ohbeegw/4MvmlsTpP0WS6A4RGJbQZw" Selector="&lt;html app='chrome.exe' title='Talent requests • Whoz' /&gt;" Url="https://app.whoz.com/workspace/65a68c12390d1d399d5139a7/demands/assignments/requests;workspaceId=65a68c12390d1d399d5139a7;xf_talent_ScopeFilter_value=EMPLOYEE_STAFFED,EMPLOYEE_UNSTAFFED,EXTERNAL_STAFFED;vm_viewMode=LIST;tr_preset=FOR_TALENT_ID;tr_forTalentId=68fb8ea116668807a48b8e48;tr_sortField=startDate;tr_sortDirection=ASC" Version="V2">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="a43fe0c6d8d88a3c74c412d94bdd84ed.jpg" xmlns="">0Tu4Qn5C2Kk6VyKxRHSxaIQ</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>
